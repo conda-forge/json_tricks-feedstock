@@ -1,18 +1,18 @@
 {% set name = "json_tricks" %}
-{% set version = "3.17.3" %}
-{% set sha256 = "71561eedad7c22dde019e9a38ff8c46ebd91da789e31e2513f627dd2cbbdbf56" %}
+{% set version = "3.18.0" %}
+{% set sha256 = "ac39da61d2cc8c9572f12e33ee45b201da6244d3f7530d287eaf7a4b3316f811" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
   noarch: python
-  number: 1
+  number: 0
   script: {{ PYTHON }} -m pip install . --no-deps -vv
 
 requirements:
