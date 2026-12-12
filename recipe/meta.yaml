@@ -1,6 +1,6 @@
 {% set name = "json_tricks" %}
-{% set version = "3.19.0" %}
-{% set sha256 = "9435c8cf07292028a836f5f954d5d7adc354c01b53948df295b314d1e8e3b102" %}
+{% set version = "3.20.0" %}
+{% set sha256 = "b363beae6336f405f9e32485e7356e904ff80c6953da3d76d5cf2c098746477a" %}
 
 package:
   name: {{ name|lower }}
